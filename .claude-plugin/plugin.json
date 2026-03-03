@@ -1,0 +1,12 @@
+{
+  "name": "pm33",
+  "description": "Connect Claude to PM33 — an AI-powered product management platform. Query backlogs, prioritize with WSJF, forecast delivery dates, analyze competitive threats, generate PRDs with strategic context, and schedule portfolios. Includes a Product Manager skill with 8 multi-tool chaining workflows.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PM33",
+    "url": "https://pm-33.io"
+  },
+  "homepage": "https://pm-33.io/docs/mcp",
+  "repository": "https://github.com/b33-steve/pm33-mcp",
+  "license": "MIT"
+}

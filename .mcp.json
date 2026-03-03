@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "pm33": {
+      "type": "streamable-http",
+      "url": "https://pm-33.io/mcp",
+      "headers": {
+        "x-api-key": "${PM33_API_KEY}"
+      },
+      "note": "Set PM33_API_KEY in your environment, or remove the headers block to use OAuth 2.0 PKCE instead."
+    }
+  }
+}
